@@ -3,11 +3,11 @@
   "name": "WK12 PYC @ CRA",
   "type": "manual",
   "week": "12",
-  "round": 1,
+  "round": 4,
   "create_at": 1796016148307,
   "date": "11/30/2026",
-  "state": "pregame",
-  "state_at": 1796016148307,
+  "state": "complete",
+  "state_at": 1796110803437,
   "venue": {
     "key": "ANC",
     "name": "Another Castle",
@@ -19,12 +19,10 @@
       "Godzilla",
       "DRAGON",
       "MM",
-      "Jaws",
       "Sopranos",
       "RollerCoaster",
       "STMNT",
       "SDND",
-      "KONG",
       "SWFOTE",
       "TAF",
       "CF",
@@ -33,7 +31,9 @@
       "BKSoR",
       "ED",
       "TZ",
-      "FALLOUT"
+      "FALLOUT",
+      "CactusCanyon",
+      "UXMEN"
     ]
   },
   "away": {
@@ -51,76 +51,81 @@
     ],
     "lineup": [
       {
-        "key": "c6c03b1ce2178defdca0e747cfbf7c541c59f1b2",
-        "name": "Astri Niederkorn",
+        "key": "ff3638d240dd12f06728fc95557574d8e4e6b64b",
+        "name": "Jarrett Gaddy",
         "sub": false,
-        "num_played": 0,
-        "IPR": 2
-      },
-      {
-        "key": "104f8daa15c15d38f2fa11d07e04da837c506b97",
-        "name": "Bobby Boden",
-        "sub": false,
-        "num_played": 0,
-        "IPR": 3
-      },
-      {
-        "key": "f5429dee3d47b4552dcfac368ffb28050608ba4a",
-        "name": "Chandler Lattin",
-        "sub": false,
-        "num_played": 0,
-        "IPR": 2
+        "num_played": 3,
+        "IPR": 6
       },
       {
         "key": "6001799314abc8afe81e427bc58d296186e7a2fe",
         "name": "Colin O'Keefe",
         "sub": false,
-        "num_played": 0,
+        "num_played": 3,
         "IPR": 5
-      },
-      {
-        "key": "b6cbebccd6a78e525db0fa54c7e3273752fb120b",
-        "name": "David Latimer",
-        "sub": false,
-        "num_played": 0,
-        "IPR": 3
-      },
-      {
-        "key": "d5ec5a17a62f72bd2c998e6657d4c1def5a7cdd3",
-        "name": "Hunter Vogt",
-        "sub": false,
-        "num_played": 0,
-        "IPR": 4
-      },
-      {
-        "key": "ff3638d240dd12f06728fc95557574d8e4e6b64b",
-        "name": "Jarrett Gaddy",
-        "sub": false,
-        "num_played": 0,
-        "IPR": 6
-      },
-      {
-        "key": "9b2d0f9bb4eb7a1cadbe20dbbda8641c76e48c93",
-        "name": "Mason Dunbar",
-        "sub": false,
-        "num_played": 0,
-        "IPR": 4
-      },
-      {
-        "key": "fb330a164ac750d5ae7a9d4cf4ad175df53f6fae",
-        "name": "Nolan Collier",
-        "sub": false,
-        "num_played": 0,
-        "IPR": 2
       },
       {
         "key": "9f253276520240d0adfe0dc45d7af35ea96ef45f",
         "name": "Robbie Finnigan",
         "sub": false,
-        "num_played": 0,
+        "num_played": 3,
         "IPR": 5
+      },
+      {
+        "key": "d5ec5a17a62f72bd2c998e6657d4c1def5a7cdd3",
+        "name": "Hunter Vogt",
+        "sub": false,
+        "num_played": 3,
+        "IPR": 4
+      },
+      {
+        "key": "9b2d0f9bb4eb7a1cadbe20dbbda8641c76e48c93",
+        "name": "Mason Dunbar",
+        "sub": false,
+        "num_played": 3,
+        "IPR": 4
+      },
+      {
+        "key": "104f8daa15c15d38f2fa11d07e04da837c506b97",
+        "name": "Bobby Boden",
+        "sub": false,
+        "num_played": 3,
+        "IPR": 3
+      },
+      {
+        "key": "b6fbf658e465c9f6745f0c4cfe936c760ab7c2d3",
+        "name": "Erik Rikansrud",
+        "sub": true,
+        "IPR": 3,
+        "num_played": 3
+      },
+      {
+        "key": "c6c03b1ce2178defdca0e747cfbf7c541c59f1b2",
+        "name": "Astri Niederkorn",
+        "sub": false,
+        "num_played": 3,
+        "IPR": 2
+      },
+      {
+        "key": "f5429dee3d47b4552dcfac368ffb28050608ba4a",
+        "name": "Chandler Lattin",
+        "sub": false,
+        "num_played": 3,
+        "IPR": 2
+      },
+      {
+        "key": "fb330a164ac750d5ae7a9d4cf4ad175df53f6fae",
+        "name": "Nolan Collier",
+        "sub": false,
+        "num_played": 3,
+        "IPR": 2
       }
-    ]
+    ],
+    "ready": true,
+    "confirmed": {
+      "by": "Joshua Francis",
+      "at": 1796098104700
+    }
   },
   "home": {
     "name": "Castle Crashers",
@@ -140,161 +145,868 @@
         "key": "39e3de381fb471dcbc6bb22b34ff60c30aef60b9",
         "name": "Armand Go",
         "sub": false,
-        "num_played": 0,
+        "num_played": 3,
+        "IPR": 6
+      },
+      {
+        "key": "56335b2fe771740bc10bc15f6de8f0a98eda2f73",
+        "name": "Connor Vermeys",
+        "sub": false,
+        "num_played": 3,
+        "IPR": 6
+      },
+      {
+        "key": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
+        "name": "Joshua Francis",
+        "sub": false,
+        "num_played": 3,
         "IPR": 6
       },
       {
         "key": "4726eeda5efca087ce5a13055efea8100f1946f6",
         "name": "Chris Tinney",
         "sub": false,
-        "num_played": 0,
+        "num_played": 3,
         "IPR": 5
-      },
-      {
-        "key": "56335b2fe771740bc10bc15f6de8f0a98eda2f73",
-        "name": "Connor Vermeys",
-        "sub": false,
-        "num_played": 0,
-        "IPR": 6
       },
       {
         "key": "00140d700327c3273d42776345311d0126de5cbc",
         "name": "Craig R Jones",
         "sub": false,
-        "num_played": 0,
+        "num_played": 3,
         "IPR": 5
       },
       {
         "key": "a535e9cfba088934b8c00af598634681a3439ff9",
         "name": "Jay Ostby",
         "sub": false,
-        "num_played": 0,
+        "num_played": 3,
         "IPR": 5
-      },
-      {
-        "key": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
-        "name": "Joshua Francis",
-        "sub": false,
-        "num_played": 0,
-        "IPR": 6
       },
       {
         "key": "21c2dfd8bcfcb7cb45abb65d3cbfc88af62e90f7",
         "name": "Justin Ari",
         "sub": false,
-        "num_played": 0,
+        "num_played": 3,
         "IPR": 5
-      },
-      {
-        "key": "bd94465931a6297c2334f886a1935af8d5176654",
-        "name": "Ken Disbennett",
-        "sub": false,
-        "num_played": 0,
-        "IPR": 3
       },
       {
         "key": "f4b767b8845afddd8c02b15d8f02df194d05f787",
         "name": "MJ Moscola",
         "sub": false,
-        "num_played": 0,
+        "num_played": 3,
         "IPR": 2
       },
       {
         "key": "9d26c040110deeeb3a4c3ba8ff191bb158c1df72",
         "name": "Nate Tompkins",
         "sub": false,
-        "num_played": 0,
+        "num_played": 3,
         "IPR": 2
+      },
+      {
+        "key": "d1809b258834c6ca2ed7294e70fc9bf8f31cd8c8",
+        "name": "Kole Sandborg",
+        "sub": true,
+        "IPR": 1,
+        "num_played": 3
       }
-    ]
+    ],
+    "ready": true,
+    "confirmed": {
+      "by": "Hunter Vogt",
+      "at": 1796098526952
+    }
   },
   "rounds": [
     {
       "n": 1,
       "games": [
         {
-          "n": 1
+          "n": 1,
+          "machine": "CF",
+          "player_1": "9b2d0f9bb4eb7a1cadbe20dbbda8641c76e48c93",
+          "player_3": "f5429dee3d47b4552dcfac368ffb28050608ba4a",
+          "player_2": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
+          "player_4": "39e3de381fb471dcbc6bb22b34ff60c30aef60b9",
+          "photos": [
+            {
+              "uploaded_by": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
+              "url": "/pics/d535fee68ea78d5a45d3b8f199e3654b268b1080",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 188
+            }
+          ],
+          "done": true,
+          "points_1": 0,
+          "points_2": 2.5,
+          "points_3": 0,
+          "points_4": 2.5,
+          "points_13": 0,
+          "points_24": 5,
+          "score_13": 31950,
+          "score_24": 139080,
+          "score_1": 20970,
+          "score_2": 86790,
+          "score_3": 10980,
+          "score_4": 52290,
+          "away_points": 0,
+          "home_points": 5,
+          "complete_at": 1796100252886
         },
         {
-          "n": 2
+          "n": 2,
+          "machine": "Sopranos",
+          "player_1": "6001799314abc8afe81e427bc58d296186e7a2fe",
+          "player_3": "9f253276520240d0adfe0dc45d7af35ea96ef45f",
+          "player_2": "f4b767b8845afddd8c02b15d8f02df194d05f787",
+          "player_4": "00140d700327c3273d42776345311d0126de5cbc",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "6001799314abc8afe81e427bc58d296186e7a2fe",
+              "url": "/pics/445d02431e0315467e80944bd2c3290f84fcfa67",
+              "rot": 0,
+              "scale": 1,
+              "dx": 608,
+              "dy": 0
+            }
+          ],
+          "points_1": 2.5,
+          "points_2": 0,
+          "points_3": 2.5,
+          "points_4": 0,
+          "points_13": 5,
+          "points_24": 0,
+          "score_13": 141076400,
+          "score_24": 31577710,
+          "score_1": 63238420,
+          "score_2": 19890230,
+          "score_3": 77837980,
+          "score_4": 11687480,
+          "away_points": 5,
+          "home_points": 0,
+          "complete_at": 1796101552405
         },
         {
-          "n": 3
+          "n": 3,
+          "machine": "UXMEN",
+          "player_1": "fb330a164ac750d5ae7a9d4cf4ad175df53f6fae",
+          "player_3": "d5ec5a17a62f72bd2c998e6657d4c1def5a7cdd3",
+          "player_2": "56335b2fe771740bc10bc15f6de8f0a98eda2f73",
+          "player_4": "9d26c040110deeeb3a4c3ba8ff191bb158c1df72",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "9d26c040110deeeb3a4c3ba8ff191bb158c1df72",
+              "url": "/pics/6a3703117bb9f2e60d5b5ee9ab0eefcadd970323",
+              "rot": 0,
+              "scale": 2.1768898577187947,
+              "dx": -10,
+              "dy": -448
+            }
+          ],
+          "score_1": 45341450,
+          "score_2": 116717940,
+          "score_3": 104958490,
+          "score_4": 135503730,
+          "points_1": 0,
+          "points_2": 2.5,
+          "points_3": 0,
+          "points_4": 2.5,
+          "score_13": 150299940,
+          "score_24": 252221670,
+          "points_13": 0,
+          "points_24": 5,
+          "away_points": 0,
+          "home_points": 5,
+          "complete_at": 1796100673309
         },
         {
-          "n": 4
+          "n": 4,
+          "machine": "CactusCanyon",
+          "player_1": "b6fbf658e465c9f6745f0c4cfe936c760ab7c2d3",
+          "player_3": "104f8daa15c15d38f2fa11d07e04da837c506b97",
+          "player_2": "4726eeda5efca087ce5a13055efea8100f1946f6",
+          "player_4": "d1809b258834c6ca2ed7294e70fc9bf8f31cd8c8",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "104f8daa15c15d38f2fa11d07e04da837c506b97",
+              "url": "/pics/31b99d2eaf9dd48992d62aa55e0ffc2a111438ea",
+              "rot": 0,
+              "scale": 2.8402295505467525,
+              "dx": -83,
+              "dy": -499
+            }
+          ],
+          "score_1": 11923660,
+          "score_2": 4559190,
+          "score_3": 64229340,
+          "score_4": 26856820,
+          "points_1": 1.5,
+          "points_2": 0,
+          "points_3": 2.5,
+          "points_4": 1,
+          "score_13": 76153000,
+          "score_24": 31416010,
+          "points_13": 4,
+          "points_24": 1,
+          "away_points": 4,
+          "home_points": 1,
+          "complete_at": 1796100874890
         }
-      ]
+      ],
+      "metrics": {
+        "picked": 1796098829767,
+        "responded": 1796099109081,
+        "completed": 1796101552406,
+        "confirmed": {
+          "away": 1796101562054,
+          "home": 1796101564472
+        }
+      },
+      "done": true,
+      "left_confirmed": {
+        "by": "Hunter Vogt",
+        "at": 1796101562054
+      },
+      "right_confirmed": {
+        "by": "Joshua Francis",
+        "at": 1796101564472
+      }
     },
     {
       "n": 2,
       "games": [
         {
-          "n": 1
+          "n": 1,
+          "machine": "SWFOTE",
+          "player_1": "a535e9cfba088934b8c00af598634681a3439ff9",
+          "player_2": "fb330a164ac750d5ae7a9d4cf4ad175df53f6fae",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "fb330a164ac750d5ae7a9d4cf4ad175df53f6fae",
+              "url": "/pics/85d6fb72565c99968633c2d39c1d93f87da34e5d",
+              "rot": 0,
+              "scale": 2.3045946838190066,
+              "dx": -157,
+              "dy": -1283
+            }
+          ],
+          "score_1": 78559720,
+          "score_2": 206988890,
+          "points_1": 0,
+          "points_2": 3,
+          "points_13": 0,
+          "points_24": 3,
+          "score_13": 78559720,
+          "score_24": 206988890,
+          "away_points": 3,
+          "home_points": 0,
+          "complete_at": 1796103394222
         },
         {
-          "n": 2
+          "n": 2,
+          "machine": "RollerCoaster",
+          "player_1": "21c2dfd8bcfcb7cb45abb65d3cbfc88af62e90f7",
+          "player_2": "9f253276520240d0adfe0dc45d7af35ea96ef45f",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "9f253276520240d0adfe0dc45d7af35ea96ef45f",
+              "url": "/pics/537ef23736f97892f590c781c5abc3e498eda375",
+              "rot": 0,
+              "scale": 2.4349044003585547,
+              "dx": -71,
+              "dy": 2
+            }
+          ],
+          "score_1": 4877490,
+          "score_2": 15146480,
+          "points_1": 0,
+          "points_2": 3,
+          "points_13": 0,
+          "points_24": 3,
+          "score_13": 4877490,
+          "score_24": 15146480,
+          "away_points": 3,
+          "home_points": 0,
+          "complete_at": 1796103931587
         },
         {
-          "n": 3
+          "n": 3,
+          "machine": "DRAGON",
+          "player_1": "d1809b258834c6ca2ed7294e70fc9bf8f31cd8c8",
+          "player_2": "9b2d0f9bb4eb7a1cadbe20dbbda8641c76e48c93",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "4726eeda5efca087ce5a13055efea8100f1946f6",
+              "url": "/pics/c38797e9a3b1d376065edf60efd015de6798d3a7",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 0
+            }
+          ],
+          "points_1": 2,
+          "points_2": 1,
+          "points_3": 0,
+          "points_4": 0,
+          "points_13": 2,
+          "points_24": 1,
+          "score_13": 517980,
+          "score_24": 356770,
+          "score_1": 517980,
+          "score_2": 356770,
+          "away_points": 1,
+          "home_points": 2,
+          "complete_at": 1796103574836
         },
         {
-          "n": 4
+          "n": 4,
+          "machine": "Godzilla",
+          "player_1": "56335b2fe771740bc10bc15f6de8f0a98eda2f73",
+          "player_2": "ff3638d240dd12f06728fc95557574d8e4e6b64b",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
+              "url": "/pics/b22e49fa076bd18742712a31b57c14d1e323483f",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 188
+            }
+          ],
+          "points_1": 1,
+          "points_2": 2,
+          "points_3": 0,
+          "points_4": 0,
+          "points_13": 1,
+          "points_24": 2,
+          "score_13": 865941850,
+          "score_24": 1524673840,
+          "score_1": 865941850,
+          "score_2": 1524673840,
+          "away_points": 2,
+          "home_points": 1,
+          "complete_at": 1796104909880
         },
         {
-          "n": 5
+          "n": 5,
+          "machine": "SDND",
+          "player_1": "4726eeda5efca087ce5a13055efea8100f1946f6",
+          "player_2": "104f8daa15c15d38f2fa11d07e04da837c506b97",
+          "photos": [
+            {
+              "uploaded_by": "4726eeda5efca087ce5a13055efea8100f1946f6",
+              "url": "/pics/a69326eed21dfddd034c2b980995a6e84762aeb5",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 0
+            }
+          ],
+          "done": true,
+          "points_1": 3,
+          "points_2": 0,
+          "points_3": 0,
+          "points_4": 0,
+          "points_13": 3,
+          "points_24": 0,
+          "score_13": 401542370,
+          "score_24": 26955820,
+          "score_1": 401542370,
+          "score_2": 26955820,
+          "away_points": 0,
+          "home_points": 3,
+          "complete_at": 1796103123314
         },
         {
-          "n": 6
+          "n": 6,
+          "machine": "SternPark",
+          "player_1": "00140d700327c3273d42776345311d0126de5cbc",
+          "player_2": "c6c03b1ce2178defdca0e747cfbf7c541c59f1b2",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
+              "url": "/pics/77e33077824bc84d296a8c13ec05370d39120a34",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 188
+            }
+          ],
+          "points_1": 2,
+          "points_2": 1,
+          "points_3": 0,
+          "points_4": 0,
+          "points_13": 2,
+          "points_24": 1,
+          "score_13": 119331060,
+          "score_24": 115298390,
+          "score_1": 119331060,
+          "score_2": 115298390,
+          "away_points": 1,
+          "home_points": 2,
+          "complete_at": 1796103526940
         },
         {
-          "n": 7
+          "n": 7,
+          "machine": "Spiderman",
+          "player_1": "f4b767b8845afddd8c02b15d8f02df194d05f787",
+          "player_2": "b6fbf658e465c9f6745f0c4cfe936c760ab7c2d3",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "d5ec5a17a62f72bd2c998e6657d4c1def5a7cdd3",
+              "url": "/pics/1d5902e65fd7887c66a217fd1f31cbc3451a9ba6",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 0
+            }
+          ],
+          "points_1": 0,
+          "points_2": 3,
+          "points_3": 0,
+          "points_4": 0,
+          "points_13": 0,
+          "points_24": 3,
+          "score_13": 5028360,
+          "score_24": 75221850,
+          "score_1": 5028360,
+          "score_2": 75221850,
+          "away_points": 3,
+          "home_points": 0,
+          "complete_at": 1796103297916
         }
-      ]
+      ],
+      "metrics": {
+        "picked": 1796101950440,
+        "responded": 1796102480062,
+        "completed": 1796104909883,
+        "confirmed": {
+          "home": 1796104916495,
+          "away": 1796104929409
+        }
+      },
+      "done": true,
+      "left_confirmed": {
+        "by": "Joshua Francis",
+        "at": 1796104916495
+      },
+      "right_confirmed": {
+        "by": "Hunter Vogt",
+        "at": 1796104929409
+      }
     },
     {
       "n": 3,
       "games": [
         {
-          "n": 1
+          "n": 1,
+          "machine": "BKSoR",
+          "player_1": "9b2d0f9bb4eb7a1cadbe20dbbda8641c76e48c93",
+          "player_2": "21c2dfd8bcfcb7cb45abb65d3cbfc88af62e90f7",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "21c2dfd8bcfcb7cb45abb65d3cbfc88af62e90f7",
+              "url": "/pics/4adc8764f31d198663a1a4cb447b7956e96f1772",
+              "rot": 0,
+              "scale": 1,
+              "dx": 608,
+              "dy": 0
+            }
+          ],
+          "points_1": 1,
+          "points_2": 2,
+          "points_3": 0,
+          "points_4": 0,
+          "points_13": 1,
+          "points_24": 2,
+          "score_13": 130502540,
+          "score_24": 195913310,
+          "score_1": 130502540,
+          "score_2": 195913310,
+          "away_points": 1,
+          "home_points": 2,
+          "complete_at": 1796106973323
         },
         {
-          "n": 2
+          "n": 2,
+          "machine": "CF",
+          "player_1": "f5429dee3d47b4552dcfac368ffb28050608ba4a",
+          "player_2": "39e3de381fb471dcbc6bb22b34ff60c30aef60b9",
+          "photos": [
+            {
+              "uploaded_by": "39e3de381fb471dcbc6bb22b34ff60c30aef60b9",
+              "url": "/pics/f52adb4142ef81f44513146a431517bdc1c6ea16",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 0
+            }
+          ],
+          "done": true,
+          "points_1": 0,
+          "points_2": 3,
+          "points_3": 0,
+          "points_4": 0,
+          "points_13": 0,
+          "points_24": 3,
+          "score_13": 15600,
+          "score_24": 69170,
+          "score_1": 15600,
+          "score_2": 69170,
+          "away_points": 0,
+          "home_points": 3,
+          "complete_at": 1796106216455
         },
         {
-          "n": 3
+          "n": 3,
+          "machine": "Sopranos",
+          "player_1": "6001799314abc8afe81e427bc58d296186e7a2fe",
+          "player_2": "4726eeda5efca087ce5a13055efea8100f1946f6",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
+              "url": "/pics/fa5b22a5f6e5ec21dd67689cb2eee643552e57e3",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 188
+            }
+          ],
+          "points_1": 2,
+          "points_2": 1,
+          "points_3": 0,
+          "points_4": 0,
+          "points_13": 2,
+          "points_24": 1,
+          "score_13": 90477550,
+          "score_24": 83188280,
+          "score_1": 90477550,
+          "score_2": 83188280,
+          "away_points": 2,
+          "home_points": 1,
+          "complete_at": 1796107603037
         },
         {
-          "n": 4
+          "n": 4,
+          "machine": "UXMEN",
+          "player_1": "d5ec5a17a62f72bd2c998e6657d4c1def5a7cdd3",
+          "player_2": "9d26c040110deeeb3a4c3ba8ff191bb158c1df72",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "9d26c040110deeeb3a4c3ba8ff191bb158c1df72",
+              "url": "/pics/fe7c9b9f9d3fe3853e81ac7f6bfd825f6693168e",
+              "rot": 0,
+              "scale": 2.8144300269765914,
+              "dx": -38,
+              "dy": -517
+            }
+          ],
+          "score_1": 41074130,
+          "score_2": 101411310,
+          "points_1": 0,
+          "points_2": 3,
+          "points_13": 0,
+          "points_24": 3,
+          "score_13": 41074130,
+          "score_24": 101411310,
+          "away_points": 0,
+          "home_points": 3,
+          "complete_at": 1796106414578
         },
         {
-          "n": 5
+          "n": 5,
+          "machine": "AFM",
+          "player_1": "c6c03b1ce2178defdca0e747cfbf7c541c59f1b2",
+          "player_2": "a535e9cfba088934b8c00af598634681a3439ff9",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "d5ec5a17a62f72bd2c998e6657d4c1def5a7cdd3",
+              "url": "/pics/0d7ed759c3b175eec42b706cd6a1d0c8571a668e",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 0
+            }
+          ],
+          "points_1": 3,
+          "points_2": 0,
+          "points_3": 0,
+          "points_4": 0,
+          "points_13": 3,
+          "points_24": 0,
+          "score_13": 2454608980,
+          "score_24": 448668800,
+          "score_1": 2454608980,
+          "score_2": 448668800,
+          "away_points": 3,
+          "home_points": 0,
+          "complete_at": 1796106424464
         },
         {
-          "n": 6
+          "n": 6,
+          "machine": "CactusCanyon",
+          "player_1": "104f8daa15c15d38f2fa11d07e04da837c506b97",
+          "player_2": "f4b767b8845afddd8c02b15d8f02df194d05f787",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
+              "url": "/pics/6a5434f08682b477f640266ef17b188990c6bc00",
+              "rot": 0,
+              "scale": 1,
+              "dx": 610,
+              "dy": 0
+            }
+          ],
+          "points_1": 1,
+          "points_2": 2,
+          "points_3": 0,
+          "points_4": 0,
+          "points_13": 1,
+          "points_24": 2,
+          "score_13": 13205990,
+          "score_24": 19685180,
+          "score_1": 13205990,
+          "score_2": 19685180,
+          "away_points": 1,
+          "home_points": 2,
+          "complete_at": 1796107014089
         },
         {
-          "n": 7
+          "n": 7,
+          "machine": "POKEMON",
+          "player_1": "ff3638d240dd12f06728fc95557574d8e4e6b64b",
+          "player_2": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
+              "url": "/pics/b7a310ceb2c6606717d3b8cdb9795c3f7d802b46",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 188
+            }
+          ],
+          "points_1": 0,
+          "points_2": 3,
+          "points_3": 0,
+          "points_4": 0,
+          "points_13": 0,
+          "points_24": 3,
+          "score_13": 295665820,
+          "score_24": 881060190,
+          "score_1": 295665820,
+          "score_2": 881060190,
+          "away_points": 0,
+          "home_points": 3,
+          "complete_at": 1796107312281
         }
-      ]
+      ],
+      "metrics": {
+        "picked": 1796105218552,
+        "responded": 1796105741854,
+        "completed": 1796107603039,
+        "confirmed": {
+          "home": 1796107621843,
+          "away": 1796107695856
+        }
+      },
+      "done": true,
+      "right_confirmed": {
+        "by": "Joshua Francis",
+        "at": 1796107621843
+      },
+      "left_confirmed": {
+        "by": "Hunter Vogt",
+        "at": 1796107695856
+      }
     },
     {
       "n": 4,
       "games": [
         {
-          "n": 1
+          "n": 1,
+          "machine": "DRAGON",
+          "player_1": "39e3de381fb471dcbc6bb22b34ff60c30aef60b9",
+          "player_3": "d1809b258834c6ca2ed7294e70fc9bf8f31cd8c8",
+          "player_2": "f5429dee3d47b4552dcfac368ffb28050608ba4a",
+          "player_4": "c6c03b1ce2178defdca0e747cfbf7c541c59f1b2",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "39e3de381fb471dcbc6bb22b34ff60c30aef60b9",
+              "url": "/pics/f635cbf46a31243a89f47f9809928906484dcc9c",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 0
+            }
+          ],
+          "points_1": 2.5,
+          "points_2": 1,
+          "points_3": 1.5,
+          "points_4": 0,
+          "points_13": 4,
+          "points_24": 1,
+          "score_13": 902320,
+          "score_24": 522070,
+          "score_1": 744050,
+          "score_2": 390480,
+          "score_3": 158270,
+          "score_4": 131590,
+          "away_points": 1,
+          "home_points": 4,
+          "complete_at": 1796109762541
         },
         {
-          "n": 2
+          "n": 2,
+          "machine": "8Ball",
+          "player_1": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
+          "player_3": "9d26c040110deeeb3a4c3ba8ff191bb158c1df72",
+          "player_2": "d5ec5a17a62f72bd2c998e6657d4c1def5a7cdd3",
+          "player_4": "b6fbf658e465c9f6745f0c4cfe936c760ab7c2d3",
+          "photos": [
+            {
+              "uploaded_by": "07ebb404cc00e5e0ee124c5be2f175a9797a7d4d",
+              "url": "/pics/2f3e9ffdb3ca25ef0d8db4f6b662e2a5a7d1c781",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 188
+            }
+          ],
+          "done": true,
+          "points_1": 2.5,
+          "points_2": 0,
+          "points_3": 1.5,
+          "points_4": 1,
+          "points_13": 4,
+          "points_24": 1,
+          "score_13": 1141880,
+          "score_24": 289730,
+          "score_1": 1020480,
+          "score_2": 75050,
+          "score_3": 121400,
+          "score_4": 214680,
+          "away_points": 1,
+          "home_points": 4,
+          "complete_at": 1796109667002
         },
         {
-          "n": 3
+          "n": 3,
+          "machine": "SWFOTE",
+          "player_1": "56335b2fe771740bc10bc15f6de8f0a98eda2f73",
+          "player_3": "a535e9cfba088934b8c00af598634681a3439ff9",
+          "player_2": "fb330a164ac750d5ae7a9d4cf4ad175df53f6fae",
+          "player_4": "9f253276520240d0adfe0dc45d7af35ea96ef45f",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "56335b2fe771740bc10bc15f6de8f0a98eda2f73",
+              "url": "/pics/e94f3987dd4f249f0fd77b7932a2ec49f3f29eed",
+              "rot": 0,
+              "scale": 1.6247358685322222,
+              "dx": -617,
+              "dy": -564
+            }
+          ],
+          "score_1": 300490270,
+          "score_2": 160135540,
+          "score_3": 671963070,
+          "score_4": 203580880,
+          "points_1": 2.5,
+          "points_2": 0,
+          "points_3": 2.5,
+          "points_4": 0,
+          "score_13": 972453340,
+          "score_24": 363716420,
+          "points_13": 5,
+          "points_24": 0,
+          "away_points": 0,
+          "home_points": 5,
+          "complete_at": 1796110376288
         },
         {
-          "n": 4
+          "n": 4,
+          "machine": "SternPark",
+          "player_1": "21c2dfd8bcfcb7cb45abb65d3cbfc88af62e90f7",
+          "player_3": "00140d700327c3273d42776345311d0126de5cbc",
+          "player_2": "6001799314abc8afe81e427bc58d296186e7a2fe",
+          "player_4": "ff3638d240dd12f06728fc95557574d8e4e6b64b",
+          "done": true,
+          "photos": [
+            {
+              "uploaded_by": "4726eeda5efca087ce5a13055efea8100f1946f6",
+              "url": "/pics/cdfb768beddfab0c7141ed4156d69dae64106ce5",
+              "rot": 0,
+              "scale": 1,
+              "dx": 0,
+              "dy": 0
+            }
+          ],
+          "points_1": 1.5,
+          "points_2": 0,
+          "points_3": 2.5,
+          "points_4": 1,
+          "points_13": 4,
+          "points_24": 1,
+          "score_13": 773234080,
+          "score_24": 451517780,
+          "score_1": 253031590,
+          "score_2": 44087890,
+          "score_3": 520202490,
+          "score_4": 407429890,
+          "away_points": 1,
+          "home_points": 4,
+          "complete_at": 1796110565408
         }
-      ]
+      ],
+      "metrics": {
+        "picked": 1796107801369,
+        "responded": 1796108220967,
+        "completed": 1796110565410,
+        "confirmed": {
+          "away": 1796110581211,
+          "home": 1796110803437
+        }
+      },
+      "done": true,
+      "right_confirmed": {
+        "by": "Hunter Vogt",
+        "at": 1796110581211
+      },
+      "left_confirmed": {
+        "by": "Joshua Francis",
+        "at": 1796110803437
+      }
     }
   ],
-  "players": []
+  "players": [],
+  "metrics": {
+    "set": {
+      "away": 1796097903655,
+      "home": 1796098103321
+    },
+    "confirm": {
+      "home": 1796098104700,
+      "away": 1796098526952
+    }
+  }
 }
